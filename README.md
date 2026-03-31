@@ -44,7 +44,8 @@ pip install scapy netifaces
 ```
 
 ---
-### Problemas en Windows:
+
+### Problemas en Windows
 
 * Dificultad para identificar interfaces de red (GUID / Npcap)
 * Problemas al capturar respuestas ARP
@@ -71,7 +72,7 @@ sudo python3 script.py
 3. Presionar **"Iniciar Spoofing"**
 4. Observar los paquetes enviados en consola
 5. Presionar **"Detener Spoofing"** para finalizar
-   
+
 ---
 
 ## 🧪 Escenario de laboratorio recomendado

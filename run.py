@@ -19,8 +19,6 @@ mac_atacante = addrs[netifaces.AF_LINK][0]['addr']
 print(f"MAC del atacante: {mac_atacante}")
 print(f"Gateway: {ip_puerta_enlace}")
 
-
-
 ataque_en_curso = False
 
 def obtener_mac(ip):
